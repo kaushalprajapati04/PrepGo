@@ -1,0 +1,13 @@
+{
+  "name": "prepgo-backend",
+  "version": "1.0.0",
+  "description": "MongoDB and Mongoose database module for PrepGo",
+  "main": "src/config/db.js",
+  "scripts": {
+    "test": "node tests/database.test.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "mongoose": "^8.8.0"
+  }
+}
