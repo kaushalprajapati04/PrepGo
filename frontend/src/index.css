@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+  html,
+  body {
+    overflow-x: clip;
+  }
+  body {
+    @apply font-sans antialiased text-[#17313C] bg-[#F8FAFC] dark:text-white dark:bg-[#02191F] transition-colors duration-200;
+  }
+  :focus-visible {
+    outline: 2px solid #00bfa5;
+    outline-offset: 2px;
+  }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.35s ease-out both;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.3);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 191, 165, 0.5);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #FF287A 0%, #FF9E19 50%, #FFD21F 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-teal-gradient {
+  background: linear-gradient(135deg, #00BFA5 0%, #14D4B5 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.bg-prep-gradient {
+  background: linear-gradient(135deg, #FF287A 0%, #FF9E19 50%, #FFD21F 100%);
+}
+
+.bg-teal-gradient {
+  background: linear-gradient(135deg, #00BFA5 0%, #14D4B5 100%);
+}
