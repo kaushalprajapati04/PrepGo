@@ -1,0 +1,21 @@
+PrepGo frontend — VS Code me chalane ke steps
+
+1. VS Code me ye `frontend` folder kholo.
+2. Terminal kholo (Ctrl + `) aur ye chalao:
+   npm install
+   npm run dev
+   Frontend chalega: http://localhost:5173
+
+3. Login aur data ke liye backend bhi chahiye. Dusra terminal kholo:
+   cd ../backend
+   npm install
+   node scripts/seed.js   (sirf pehli baar)
+   npm run dev
+   Backend chalega: http://localhost:5000
+
+4. Demo login:
+   Email: kaushal@prepgo.edu
+   Password: Password123!
+
+Note: frontend akele bhi khul jayega, par login aur questions ke liye
+backend ka chalna zaroori hai. Node.js 18 ya usse upar chahiye.
