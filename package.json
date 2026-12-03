@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
   "name": "prepgo-frontend",
   "version": "1.0.0",
   "type": "module",
@@ -27,5 +28,17 @@
     "sharp": "^0.35.5",
     "tailwindcss": "^3.4.17",
     "vite": "^6.2.1"
+=======
+  "name": "prepgo-backend",
+  "version": "1.0.0",
+  "description": "MongoDB and Mongoose database module for PrepGo",
+  "main": "src/config/db.js",
+  "scripts": {
+    "test": "node tests/database.test.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "mongoose": "^8.8.0"
+>>>>>>> 0754af39d03bd8d32dcedae79b3cab9df92e0854
   }
 }
